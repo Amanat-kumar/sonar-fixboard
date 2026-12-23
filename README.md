@@ -1,4 +1,4 @@
-# Sonar Issue Workbench
+# Sonar FixBoard
 
 A small local React + Node app for fixing SonarQube issues without constant context switching.
 
@@ -104,7 +104,3 @@ cp data/config.example.json data/config.json
 - Sonar fetch paginates through issues (up to 20 pages × 500 issues per page).
 - The app stores the last fetched report in `data/report.json` for local reuse.
 - This is a local developer tool; review changes with your normal tests/git workflow before committing.
-
-## Suggested repo name
-
-**`sonar-issue-workbench`** (alternatives: `sonar-fixboard`, `sonar-issues-local-viewer`)
