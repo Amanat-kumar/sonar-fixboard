@@ -1,0 +1,14 @@
+{
+  "fetchedAt": "2026-01-01T00:00:00.000Z",
+  "issues": [
+    {
+      "key": "example-issue-key",
+      "rule": "java:S123",
+      "severity": "MAJOR",
+      "component": "your-sonar-project-key:src/main/java/com/example/App.java",
+      "line": 42,
+      "message": "Example issue message from Sonar.",
+      "type": "CODE_SMELL"
+    }
+  ]
+}

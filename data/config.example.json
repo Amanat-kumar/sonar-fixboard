@@ -1,0 +1,6 @@
+{
+  "projectPath": "/absolute/path/to/your/local/project",
+  "sonarUrl": "https://sonar.example.com",
+  "projectKey": "your-sonar-project-key",
+  "token": "YOUR_SONAR_TOKEN_OPTIONAL"
+}
